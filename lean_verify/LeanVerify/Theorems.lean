@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms velox_reentrancy_blocked
+#print axioms velox_underpaid_rejected
+#print axioms velox_zero_owner_rejected
+#print axioms velox_mint_preserves_cap
+#print axioms velox_mint_conserves_supply_diff
+end LeanVerify
